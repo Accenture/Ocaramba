@@ -30,4 +30,4 @@ This project demonstrates how to run Appium-based mobile tests using NUnit and C
 ## Notes
 
 - The sample test in `UnitTest1.cs` uses a placeholder element ID. Update it to match your app.
-- For more advanced configuration, see the [Appium documentation](https://appium.io/docs/en/about-appium/intro/).
+- For more advanced configuration, see the [Appium documentation](https://appium.io/docs/en/latest/intro/).
