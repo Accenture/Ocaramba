@@ -92,8 +92,8 @@ namespace Ocaramba.Helpers
         /// <summary>
         /// Remove all special characters except digit and letters.
         /// </summary>
-        /// <param name="name">The string to remove special chracters.</param>
-        /// <returns>String with removed all special chracters.</returns>
+        /// <param name="name">The string to remove special characters.</param>
+        /// <returns>String with removed all special characters.</returns>
         /// <example>How to use it: <code>
         /// var name = NameHelper.RemoveSpecialCharacters("country/region");
         /// </code></example>

@@ -117,7 +117,7 @@ namespace Ocaramba.Tests.PageObjects.PageObjects.TheInternet
                 case "":
                     break;
                 default:
-                    throw new ArgumentException("This keybord key is not supported: " + key);
+                    throw new ArgumentException("This keyboard key is not supported: " + key);
             }
         }
     }

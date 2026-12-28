@@ -53,7 +53,7 @@ browserstackLocal: true # <boolean> (Default false)
 # Options to be passed to BrowserStack local in-case of advanced configurations
 # localIdentifier: # <string> (Default: null) Needed if you need to run multiple instances of local.
 # forceLocal: true  # <boolean> (Default: false) Set to true if you need to resolve all your traffic via BrowserStack Local tunnel.
-# Entire list of arguments availabe here -> https://www.browserstack.com/docs/automate/selenium/manage-incoming-connections
+# Entire list of arguments available here -> https://www.browserstack.com/docs/automate/selenium/manage-incoming-connections
 
 # ===================
 # Debugging features

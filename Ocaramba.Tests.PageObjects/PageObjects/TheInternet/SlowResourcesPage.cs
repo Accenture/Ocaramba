@@ -36,7 +36,7 @@ namespace Ocaramba.Tests.PageObjects.PageObjects.TheInternet
         {
             this.Driver.WaitForAjax(timeout);
 
-            // resouces load 30 sec. on page
+            // resources load 30 sec. on page
         }
     }
 }

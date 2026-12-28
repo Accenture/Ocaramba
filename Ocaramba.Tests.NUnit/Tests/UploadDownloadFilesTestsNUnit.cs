@@ -26,7 +26,7 @@ namespace Ocaramba.Tests.NUnit.Tests
     using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     /// <summary>
-    /// Tests to test framework, downloading files, must be exexuted after UploadFilesTestsNUnit.
+    /// Tests to test framework, downloading files, must be executed after UploadFilesTestsNUnit.
     /// </summary>
     [TestFixture]
     [Category("herokuapp"), Category("NotImplementedInCoreOrUploadDownload")]

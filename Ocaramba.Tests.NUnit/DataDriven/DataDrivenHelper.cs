@@ -198,7 +198,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
         }
 
         /// <summary>
-        /// Reads the Excel data drive file and optionaly set test name.
+        /// Reads the Excel data drive file and optionally set test name.
         /// </summary>
         /// <param name="path">Full path to Excel DataDriveFile file</param>
         /// <param name="sheetName">Name of the sheet at xlsx file.</param>
