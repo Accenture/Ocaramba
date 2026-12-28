@@ -117,7 +117,7 @@ namespace Ocaramba.Logger
         /// To the string element.
         /// </summary>
         /// <param name="e">The <see cref="WebElementEventArgs"/> instance containing the event data.</param>
-        /// <returns>Formated issue.</returns>
+        /// <returns>Formatted issue.</returns>
         private static string ToStringElement(WebElementEventArgs e)
         {
             return string.Format(
@@ -139,7 +139,7 @@ namespace Ocaramba.Logger
         /// </summary>
         /// <param name="e">The <see cref="WebElementEventArgs"/> instance containing the event data.</param>
         /// <param name="attribute">The attribute.</param>
-        /// <returns>Atribute and value.</returns>
+        /// <returns>Attribute and value.</returns>
         private static string AppendAttribute(WebElementEventArgs e, string attribute)
         {
             var attrValue = attribute == "text" ? e.Element.Text : e.Element.GetAttribute(attribute);

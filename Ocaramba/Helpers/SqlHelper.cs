@@ -29,7 +29,7 @@ namespace Ocaramba.Helpers
     using NLog;
 
     /// <summary>
-    /// Class is used for execution SQL queries and reading data from database.
+    /// Class is used for executing SQL queries and reading data from database.
     /// </summary>
     public static class SqlHelper
     {
@@ -39,7 +39,7 @@ namespace Ocaramba.Helpers
         private static readonly NLog.Logger Logger = LogManager.GetCurrentClassLogger();
 
         /// <summary>
-        /// Method is used for execution SQL query (select) and reading each row from column.
+        /// Method is used for executing SQL query (select) and reading each row from column.
         /// </summary>
         /// <param name="command">SQL query.</param>
         /// <param name="connectionString">Server, user, pass.</param>
@@ -95,7 +95,7 @@ namespace Ocaramba.Helpers
         }
 
         /// <summary>
-        /// Method is used for execution SQL query (select) and reading each column from row.
+        /// Method is used for executing SQL query (select) and reading each column from row.
         /// </summary>
         /// <param name="command">SQL query.</param>
         /// <param name="connectionString">Server, user, pass.</param>

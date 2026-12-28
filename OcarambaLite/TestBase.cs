@@ -34,7 +34,7 @@ namespace Ocaramba
         /// Take screenshot if test failed and delete cached page objects.
         /// </summary>
         /// <param name="driverContext">The driver context.</param>
-        /// <returns>The saved attachements, null if not found.</returns>
+        /// <returns>The saved attachments, null if not found.</returns>
         public string[] SaveTestDetailsIfTestFailed(DriverContext driverContext)
         {
             if (driverContext.IsTestFailed)
